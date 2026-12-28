@@ -1,0 +1,2 @@
+- producer sends event to mq (message queue) it will go to email queue and push queue
+- message queue per channel (push, in-app, email, sms)
